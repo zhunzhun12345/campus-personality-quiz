@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="30 道校园日常题，测出你的大学生人格。">
+<title>大学生人格测试 · 校园手账</title>
+<style>
+:root{color-scheme:light;--ink:#202749;--muted:#505875;--blue:#222e89;--line:#d9dff1;--paper:#fffef8;--pink:#ffd5e6;--yellow:#fff09b}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);font:1rem/1.6 "Microsoft YaHei","PingFang SC",system-ui,sans-serif;background-color:#eef1ff;background-image:linear-gradient(#dbe1f7 1px,transparent 1px),linear-gradient(90deg,#dbe1f7 1px,transparent 1px);background-size:24px 24px}button,textarea{font:inherit}button{cursor:pointer}button:disabled{cursor:default;opacity:.5}button:focus-visible,textarea:focus-visible{outline:3px solid #5265d6;outline-offset:3px}a{color:inherit}
+header,footer{width:min(1040px,calc(100% - 36px));margin:auto;display:flex;justify-content:space-between;align-items:center;padding:22px 0;gap:12px}header strong{letter-spacing:.08em}header span,footer{font-size:.875rem;color:var(--muted)}main{width:min(1040px,calc(100% - 36px));margin:clamp(16px,6vh,64px) auto}.paper{background:var(--paper);border:2px solid var(--ink);border-radius:24px;box-shadow:7px 8px 0 var(--ink);padding:clamp(24px,5vw,64px)}.narrow{max-width:720px;margin:auto}.hero{display:grid;grid-template-columns:1.25fr 1fr;align-items:center;gap:24px;min-height:460px}.label{color:var(--blue);font-weight:750;font-size:.9rem;letter-spacing:.06em}h1,h2,p{margin:0}h1{font-size:clamp(2.5rem,6.5vw,5.2rem);line-height:1.09;letter-spacing:-.06em;margin:12px 0 18px}h2{font-size:clamp(1.45rem,4vw,2.2rem);line-height:1.3;margin:20px 0}.lead{color:var(--muted);margin-bottom:24px;max-width:32em}.primary,.plain{border:2px solid var(--ink);border-radius:12px;font-weight:750;padding:10px 20px;min-height:48px}.primary{background:var(--blue);color:white}.primary:hover:not(:disabled){background:#3746ab}.plain{background:white;color:var(--ink)}.plain:hover:not(:disabled){background:#edf0ff}.meta{font-size:.875rem;color:var(--muted);margin-top:16px}.art{position:relative;min-height:250px;display:grid;place-items:center;isolation:isolate}.art:before,.art:after{content:"";position:absolute;width:73%;height:74%;border:2px solid var(--ink);border-radius:18px;z-index:-1;background:var(--pink);transform:rotate(13deg)}.art:after{background:var(--yellow);transform:rotate(-12deg)}.notebook{width:76%;min-height:195px;background:#cbd6ff;border:2px solid var(--ink);border-left:15px solid var(--blue);border-radius:12px;box-shadow:4px 5px 0 var(--ink);transform:rotate(-4deg);display:grid;place-content:center;text-align:center;padding:14px;font-weight:850;font-size:clamp(1rem,3vw,2.25rem);line-height:1.2}.notebook span{font-size:2.9rem;margin-bottom:12px}.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.progress{width:100%;height:12px;accent-color:var(--blue);margin:12px 0 0}.options{display:grid;gap:12px;border:0;padding:0;margin:0 0 24px}.option{cursor:pointer;display:flex;gap:12px;align-items:center;padding:13px 15px;background:#fff;border:2px solid var(--line);border-radius:12px;min-height:54px}.option:hover,.option:has(:checked){border-color:var(--blue);background:#e9edff}.option:has(:focus-visible){outline:3px solid #5265d6;outline-offset:2px}.option input{accent-color:var(--blue);width:19px;height:19px;flex:none}.result{border:2px solid var(--ink);border-radius:18px;padding:clamp(18px,4vw,35px);margin:16px 0 22px;background:var(--result);box-shadow:4px 5px 0 var(--ink)}.result h1{font-size:clamp(2rem,6vw,3.8rem);margin:6px 0 14px}.emoji{font-size:2.5rem}.result p+p{margin-top:12px}.actions{justify-content:flex-start}.status{min-height:1.6em;margin-top:12px;color:var(--muted)}textarea{width:100%;padding:10px;border:2px solid var(--line);border-radius:8px}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media(max-width:670px){.hero{grid-template-columns:1fr;gap:8px}.art{min-height:175px}.notebook{min-height:130px;width:65%}.notebook span{font-size:2rem}header,footer{padding:15px 0}.paper{box-shadow:4px 5px 0 var(--ink)}}
+</style>
+</head>
+<body>
+<header><strong>校园手账</strong><span>原创趣味测试</span></header>
+<main id="app"></main>
+<footer><span>仅供娱乐</span><span>答题记录仅保留在当前页面</span></footer>
+<script>
+"use strict";
+const questions = [["闹钟响了，室友还在睡","悄悄关掉，顺手把门带上","给群里发一句“起床特种兵集合”","按昨晚排好的时间起床","405"],["小组作业刚布置，群里安静得很","先发一个分工草案","问问大家擅长做什么","丢个有意思的切入点","042"],["食堂常去的窗口休息了","找一条最快开饭的替代路线","试试从没见过的菜","约上同学去另一栋食堂","031"],["课堂上老师问谁愿意先发言","举手把气氛带起来","在本子上写几个观点","先观察其他人的反应","125"],["室友说今天有点丧","问他想不想一起下楼走走","默默把带回来的零食分一半","讲个刚发生的糗事","241"],["下午突然空出两节课","把待办清掉两项","找个空教室读点喜欢的东西","去没走过的校门逛逛","053"],["小组展示前发现格式乱了","列出问题，让大家各修一块","重新设计一张统一的版式","戴上耳机安静修完关键页","025"],["全寝室都在讨论周末去哪","拉群投票，把时间敲定","提议去学校附近的市集","确认有没有人更想在寝室休息","132"],["老师分享了一份很长的资料","整理成一页提纲","静下来从头读一遍","挑一个有趣的点画成小图","052"],["社团招新摊位挤满了人","主动和学长学姐聊两句","逛一遍意外遇见的小摊","问问一起逛的人最想看哪个","132"],["周五晚上舍友都出门了","享受一个人的安静","试做一直想做的宵夜","趁机整理桌面和下周计划","530"],["课堂需要临时两人讨论","先邀请旁边的人一起","问对方更想聊哪个角度","抛一个大家没想到的例子","142"],["小组开会时有两个人意见相反","先把双方的顾虑问清楚","把方案列出来约定怎么选","提出第三个折中方案","402"],["走在路上突然下雨","把伞往同行的人那边挪一点","钻进没去过的小店避雨","看地图找最近的有顶路线","430"],["考试前发现一个知识点没懂","关掉消息，专心捋一遍","约同学互相讲题","拿生活里的例子做个类比","512"],["老师给了一个开放式作业","先拆任务和截止日期","尝试一个自己都好奇的形式","选个能安静研究几天的题目","025"],["室友桌上多出一盆小植物","拍一张发群里请大家取名","查查它适合摆在哪里","问完室友再顺手帮忙浇水","154"],["小组展示结束后","招呼大家拍张照","聊聊哪个环节下次能更顺","想一想那个临场发挥还能怎么改","102"],["第一次去图书馆的新楼层","找一个角落坐下来","把每排书架都逛一圈","记下插座和打印机的位置","530"],["一起自习的人迟到了","先开工，给他留个位置","发消息问问路上是否顺利","顺手拉旁边认识的人一起学","541"],["舍友想给寝室布置一下","做一张原创门牌","问大家各自想保留什么空间","把收纳和清洁顺序安排好","240"],["校园活动还差一个志愿者","举手去负责现场联络","去试试以前没负责过的岗位","选一个能认真独立完成的岗位","135"],["作业做到一半卡壳了","休息一会再回来接着啃","找同学聊聊思路","换一种完全不同的呈现方式","512"],["朋友刚结束一场糟糕的面试","认真听他把故事讲完","约他去没吃过的店换换心情","陪他列出可以准备的下一步","430"],["下课时老师说作业提交方式改了","把新要求记进清单","提醒刚才没听清的同学","回座位研究新提交方式","045"],["班里要办一场期末小聚","主动去班群招呼人","计划一个原创小游戏","先看看哪些同学对时间地点有顾虑","124"],["老师把选题范围放宽了","挑一题可以沉下心慢慢做的","挑一个以前完全没关注的方向","挑一题试试自己构思的新做法","532"],["食堂只剩一个空座","问陌生同学能不能拼个桌","直接去找一个安静的角落","和朋友一起换一家试试","153"],["周末回看手机里的校园照片","最爱那张全员笑场的合照","最爱意外发现的小路","最爱自己拍出特别构图的那张","132"],["学期快结束了，你最想留下什么","一份清楚的学期复盘","一项独立完成的作品或笔记","一张写给照顾过自己的人的卡片","054"]];
+const types = [
+ ["课表指挥官","📋","#dce5ff","别人还在问几点开始，你已经把分工和教室发到群里了。你擅长把一团乱麻拆成大家都能上手的小任务。","你的备忘录可能比班群更懂这学期。"],
+ ["校园联络员","📣","#fff09b","尴尬冷场时，你总能找到一个自然的话头。你擅长把原本各坐各的同学拉到一张桌边。","和你出门，路上大概会停下来打好几次招呼。"],
+ ["灵感改造家","🎨","#ffd5e6","同一道作业，你能想出一个让大家忍不住多看一眼的做法。你擅长把普通素材变成有记忆点的作品。","做完 PPT 以后，你可能还想给封面换第六版。"],
+ ["校园探路员","🧭","#d5f0dc","食堂关窗和突然调课都可能变成新发现。你擅长在计划变动时找到另一条好玩的路。","你发现的新路线，最后可能成了全寝的固定路线。"],
+ ["宿舍贴心派","🫶","#ffe2c9","你听得出一句“没事”里藏着多少事。你擅长留意别人没说出口的需要，也懂得给人留一点空间。","你分零食之前，通常已经记得谁不吃辣。"],
+ ["图书馆潜水员","🎧","#e9ddff","耳机一戴，你就能把一个小问题琢磨到下课铃响。你擅长在安静里把事情想透，也常常把关键细节做扎实。","群里没说话的那半小时，你可能已经修完了最难的三页。"]
+];
+const app = document.querySelector("#app");
+let index = 0;
+let answers = [];
+function show(html, focus) {
+  app.innerHTML = html;
+  if (focus) {
+    const title = app.querySelector("h1,h2");
+    title.tabIndex = -1;
+    title.focus();
+  }
+}
+function home(focus = false) {
+  index = 0;
+  answers = [];
+  show('<section class="paper hero"><div><div class="label">宿舍 · 课堂 · 小组作业</div><h1>你是哪种<br>大学生人格？</h1><p class="lead">从食堂窗口到小组作业群，选出你平时最可能做的事，看看你是哪种校园角色。</p><button class="primary" id="start">开始测试</button><div class="meta">30 道题 · 约 5 分钟 · 6 种结果</div></div><div class="art" aria-hidden="true"><div class="notebook"><span>🎒</span>我的校园日常</div></div></section>', focus);
+  document.querySelector("#start").onclick = question;
+}
+function question() {
+  const [title, ...choices] = questions[index];
+  const key = choices.pop();
+  const last = index === questions.length - 1;
+  show('<form class="paper narrow"><div class="row"><span class="label">校园日常</span><span>第 '+(index+1)+' / '+questions.length+' 题</span></div><progress class="progress" aria-label="已答题数" value="'+answers.length+'" max="'+questions.length+'"></progress><h2>'+title+'</h2><fieldset class="options"><legend class="sr">选择你最可能做的事</legend>'+choices.map((choice,i)=>'<label class="option"><input type="radio" name="choice" value="'+i+'" '+(answers[index]===i?'checked':'')+'><span>'+choice+'</span></label>').join("")+'</fieldset><div class="row"><button class="plain" type="button" id="previous" '+(index===0?'disabled':'')+'>上一题</button><button class="primary" id="next" '+(answers[index]===undefined?'disabled':'')+'>'+(last?'查看结果':'下一题')+'</button></div></form>', true);
+  const form = app.querySelector("form");
+  const next = form.querySelector("#next");
+  form.onchange = (event) => {
+    answers[index] = Number(event.target.value);
+    form.querySelector("progress").value = answers.length;
+    next.disabled = false;
+  };
+  form.querySelector("#previous").onclick = () => { index--; question(); };
+  form.onsubmit = (event) => {
+    event.preventDefault();
+    if (answers[index] === undefined || !key[answers[index]]) return;
+    if (last) { result(); return; }
+    index++;
+    question();
+  };
+}
+function rank(selected) {
+  const points = types.map(()=>0);
+  const opportunities = types.map(()=>0);
+  const firstVotes = types.map(()=>Infinity);
+  questions.forEach((item,i)=>{
+    const keys = item[4];
+    for (const key of new Set(keys)) opportunities[Number(key)]++;
+    const person = Number(keys[selected[i]]);
+    points[person]++;
+    firstVotes[person] = Math.min(firstVotes[person],i);
+  });
+  return types.map((_,i)=>i).sort((a,b)=>
+    points[b]*opportunities[a]-points[a]*opportunities[b] ||
+    points[b]-points[a] || firstVotes[a]-firstVotes[b] || a-b);
+}
+function result() {
+  const [primary, secondary] = rank(answers);
+  const [name, emoji, color, desc, joke] = types[primary];
+  show('<section class="paper narrow"><span class="label">你的测试结果</span><article class="result" style="--result:'+color+'"><span class="emoji" aria-hidden="true">'+emoji+'</span><h1>'+name+'</h1><p>'+desc+'</p><p><strong>'+joke+'</strong></p></article><p class="lead">你也有一点「'+types[secondary][0]+'」的风格。</p><div class="row actions"><button class="primary" id="share">复制结果</button><button class="plain" id="restart">再测一次</button></div><p class="status" id="status" role="status"></p><textarea id="manual" hidden readonly aria-label="可手动复制的结果"></textarea></section>', true);
+  document.querySelector("#restart").onclick = () => home(true);
+  document.querySelector("#share").onclick = async () => {
+    const message = '我测出来是「'+name+'」'+emoji+' '+joke+' 你觉得自己是哪种大学生人格？';
+    const status = document.querySelector("#status");
+    try {
+      await navigator.clipboard.writeText(message);
+      status.textContent = "结果已复制。";
+    } catch {
+      const manual = document.querySelector("#manual");
+      manual.hidden = false;
+      manual.value = message;
+      manual.focus();
+      manual.select();
+      status.textContent = "请手动复制选中的文字。";
+    }
+  };
+}
+home();
+</script>
+</body>
+</html>
